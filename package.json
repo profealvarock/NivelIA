@@ -1,0 +1,14 @@
+{
+  "name": "nivelia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Autoevaluación gamificada de IA por profesión",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "test": "node --test tests/quiz.test.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

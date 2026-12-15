@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f7ff">
+<title>NivelIA · Test de inteligencia artificial por profesión</title>
+<link rel="icon" href="art/bot.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="icons.js"></script>
+<script defer src="quiz.js"></script>
+<script defer src="compare.js"></script>
+<script defer src="arcade.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap nav">
+<div class="logo"><img src="art/bot.svg" alt="">Nivel<span>IA</span></div>
+<div class="actions">
+<button id="help" class="plain" aria-label="Cómo funciona"></button>
+<button id="music" class="sound"></button>
+<button id="audio" class="sound"></button>
+<div class="xp"><img alt="" src="art/bolt.svg"><strong id="total">0 XP</strong></div>
+</div>
+</div></header>
+<main class="wrap" id="main" tabindex="-1"></main>
+<footer class="wrap"><button id="privacy" class="plain">Privacidad</button><span>·</span><button id="method" class="plain">Cómo se calcula tu nivel</button><span>·</span><button id="compare" class="plain">Comparar resultados</button></footer>
+<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+<noscript>Activa JavaScript para hacer la evaluación.</noscript>
+</body>
+</html>
